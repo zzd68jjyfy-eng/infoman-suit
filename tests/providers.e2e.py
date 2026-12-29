@@ -84,6 +84,8 @@ async def main():
         assert "gemini" in await pg.input_value("#formSettings [name=model]")
         await pg.fill("#formSettings [name=apiKey]", "AIza-lab"); await pg.check("#formSettings [name=remember]")
         await pg.click("#formSettings button[value=ok]")
+        # the dialog's close event saves asynchronously: wait for the save before reloading
+        await pg.wait_for_function("Object.values(localStorage).some(v => v.includes('AIza-lab'))")
         await pg.reload(); await pg.wait_for_timeout(300)
         await pg.click("#btnSettings") if await pg.query_selector("#btnSettings") else await pg.click("[title*='設定'], #btnCfg")
         assert await pg.input_value("#formSettings [name=provider]") == "gemini"
