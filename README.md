@@ -27,7 +27,7 @@
 
 ## lab を使う
 
-**すぐ試す:** 公開されている lab（https://zzd68jjyfy-eng.github.io/ironman-suit/ ）を開き、「サンプルを開く」を押します。サンプルは架空の資料で、API キーなしで COA / COAA の採用・納得・切り替えを試せます。
+**すぐ試す:** 公開されている lab（https://zzd68jjyfy-eng.github.io/infoman-suit/ ）を開き、「サンプルを開く」を押します。サンプルは架空の資料で、API キーなしで COA / COAA の採用・納得・切り替えを試せます。
 
 **自分の問いで使う:**
 
@@ -47,11 +47,11 @@
 
 iPhone の Chrome や Safari は Chrome 拡張機能を読み込めないので、スマホには Web 版の lite があります。インストールは不要です。
 
-1. https://zzd68jjyfy-eng.github.io/ironman-suit/lite/ を開き、⚙ に API キーを入れる
+1. https://zzd68jjyfy-eng.github.io/infoman-suit/lite/ を開き、⚙ に API キーを入れる
 2. 記事の URL を貼って「この記事の位置を見る」。Claude が記事を読み込んで分野を判定します
 3. 読み込めないページ（JavaScript で表示するサイト、ログイン・有料のページ）は、本文をコピーして「本文を貼って分析する」に貼る
 
-**共有メニューから1タップで使う:** 「ショートカット」アプリで「infoman-suit で見る」を作ると、Chrome・Safari・X などの共有ボタンから記事を直接 lite に渡せます。作り方は lite の画面右上の **?** に載っています（URL エンコード → テキスト `https://zzd68jjyfy-eng.github.io/ironman-suit/lite/?q=` ＋ エンコードされたテキスト → URL を開く）。
+**共有メニューから1タップで使う:** 「ショートカット」アプリで「infoman-suit で見る」を作ると、Chrome・Safari・X などの共有ボタンから記事を直接 lite に渡せます。作り方は lite の画面右上の **?** に載っています（URL エンコード → テキスト `https://zzd68jjyfy-eng.github.io/infoman-suit/lite/?q=` ＋ エンコードされたテキスト → URL を開く）。
 
 Safari の共有ボタン →「ホーム画面に追加」で、アプリのように置けます。
 
@@ -84,7 +84,7 @@ Safari の共有ボタン →「ホーム画面に追加」で、アプリのよ
 ビルドは不要です。どちらも素の HTML / CSS / JavaScript（ES modules）です。
 
 ```bash
-git clone https://github.com/zzd68jjyfy-eng/ironman-suit.git
+git clone https://github.com/zzd68jjyfy-eng/infoman-suit.git
 cd infoman-suit
 python3 -m http.server 8777
 # lab:  http://localhost:8777/lab/
@@ -143,7 +143,7 @@ The category depends on the **type of source**, regardless of the topic it cover
 
 ### Using lab
 
-**Try it without an API key.** Open [lab](https://zzd68jjyfy-eng.github.io/ironman-suit/) and select **サンプルを開く** (Open sample). The sample uses fictional sources so you can practise choosing a path, reviewing each step, and switching between COA and COAA.
+**Try it without an API key.** Open [lab](https://zzd68jjyfy-eng.github.io/infoman-suit/) and select **サンプルを開く** (Open sample). The sample uses fictional sources so you can practise choosing a path, reviewing each step, and switching between COA and COAA.
 
 **Explore your own question**
 
@@ -161,9 +161,9 @@ The category depends on the **type of source**, regardless of the topic it cover
 
 ### Using lite on a phone (including iPhone)
 
-Chrome and Safari on iPhone can’t load Chrome extensions. The [mobile web version of lite](https://zzd68jjyfy-eng.github.io/ironman-suit/lite/) runs in your browser with no installation.
+Chrome and Safari on iPhone can’t load Chrome extensions. The [mobile web version of lite](https://zzd68jjyfy-eng.github.io/infoman-suit/lite/) runs in your browser with no installation.
 
-1. Open [lite](https://zzd68jjyfy-eng.github.io/ironman-suit/lite/) and enter your API key under **⚙**.
+1. Open [lite](https://zzd68jjyfy-eng.github.io/infoman-suit/lite/) and enter your API key under **⚙**.
 2. Paste an article URL and select **この記事の位置を見る** (See where this article fits). With Claude selected, Claude fetches the article and assigns it to one of the four categories.
 3. If the page won’t load, expand **本文を貼って分析する** (Paste article text for analysis) and paste the text. This can help with pages that rely on JavaScript, require a login, or sit behind a paywall.
 
@@ -172,7 +172,7 @@ Chrome and Safari on iPhone can’t load Chrome extensions. The [mobile web vers
 In Apple’s Shortcuts app, create a shortcut called **infoman-suit で見る** (View in infoman-suit) and enable **Show in Share Sheet**. Add these actions in order.
 
 1. **URL Encode** the shortcut input.
-2. In a **Text** action, enter `https://zzd68jjyfy-eng.github.io/ironman-suit/lite/?q=` and insert the URL-encoded text immediately after the equals sign.
+2. In a **Text** action, enter `https://zzd68jjyfy-eng.github.io/infoman-suit/lite/?q=` and insert the URL-encoded text immediately after the equals sign.
 3. Use **Open URLs** to open the result of the Text action.
 
 You can now send articles directly to lite from the share menu in Chrome, Safari, X, and other apps. Tap **?** in the upper right of lite for the full setup instructions. To launch lite like an app, open it in Safari and choose **Share → Add to Home Screen**.
@@ -216,7 +216,7 @@ The first time you analyse a page on a site, Chrome may ask for permission to re
 Both apps use plain HTML, CSS, and JavaScript (ES modules). No build step is required.
 
 ```bash
-git clone https://github.com/zzd68jjyfy-eng/ironman-suit.git infoman-suit
+git clone https://github.com/zzd68jjyfy-eng/infoman-suit.git
 cd infoman-suit
 python3 -m http.server 8777
 ```
